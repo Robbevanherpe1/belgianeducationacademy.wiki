@@ -1,5 +1,3 @@
-# Belgian Education Academy
-
 The **Belgian Education Academy** is a course provider located near Ghent and Brussels, Belgium. We specialize in offering Erasmus+ courses tailored for teachers and educational staff, focusing on immersive experiences within the Belgian educational system.
 
 ## Table of Contents
